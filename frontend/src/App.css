@@ -1,0 +1,6 @@
+/* App-specific styles (kept minimal — most styling done via Tailwind + index.css) */
+@media print {
+  aside, .no-print { display: none !important; }
+  main { max-width: 100% !important; padding: 0 !important; }
+  body { background: white !important; color: black !important; }
+}
